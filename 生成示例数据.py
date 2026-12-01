@@ -1,0 +1,156 @@
+# -*- coding: utf-8 -*-
+"""生成示例交通标志数据集（仅用于演示/联调，真实项目请换成 GTSRB/GTSDB）。
+
+生成 8 类标志，每类 train 120 张、test 30 张，带随机旋转、亮度与噪点，
+保存到 data/train/<类名>、data/test/<类名>。
+"""
+import math
+import random
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+BASE = Path(__file__).resolve().parent
+DATA = BASE / "data"
+W = 160
+FONT_PATH = r"C:\Windows\Fonts\simhei.ttf"
+random.seed(2026)
+
+
+def font(size):
+    try:
+        return ImageFont.truetype(FONT_PATH, size)
+    except OSError:
+        return ImageFont.load_default()
+
+
+def sign_speed(num: str) -> Image.Image:
+    img = Image.new("RGBA", (140, 140), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse((8, 8, 132, 132), fill="white", outline=(200, 0, 0), width=12)
+    f = font(54)
+    bbox = d.textbbox((0, 0), num, font=f)
+    d.text(((140 - (bbox[2] - bbox[0])) / 2 - bbox[0], (140 - (bbox[3] - bbox[1])) / 2 - bbox[1]),
+           num, fill="black", font=f)
+    return img
+
+
+def sign_no_entry() -> Image.Image:
+    img = Image.new("RGBA", (140, 140), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse((8, 8, 132, 132), fill=(200, 0, 0), outline=(150, 0, 0), width=6)
+    d.rounded_rectangle((34, 60, 106, 80), radius=4, fill="white")
+    return img
+
+
+def sign_stop() -> Image.Image:
+    img = Image.new("RGBA", (140, 140), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    pts = []
+    for i in range(8):
+        a = math.pi / 8 + i * math.pi / 4
+        pts.append((70 + 62 * math.cos(a), 70 + 62 * math.sin(a)))
+    d.polygon(pts, fill=(200, 0, 0), outline="white")
+    f = font(58)
+    bbox = d.textbbox((0, 0), "停", font=f)
+    d.text(((140 - (bbox[2] - bbox[0])) / 2 - bbox[0], (140 - (bbox[3] - bbox[1])) / 2 - bbox[1]),
+           "停", fill="white", font=f)
+    return img
+
+
+def triangle_base() -> tuple:
+    img = Image.new("RGBA", (140, 140), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.polygon([(70, 8), (6, 126), (134, 126)], fill=(255, 205, 0), outline="black", width=6)
+    return img, d
+
+
+def sign_pedestrian() -> Image.Image:
+    img, d = triangle_base()
+    # 简笔行人
+    d.ellipse((64, 40, 76, 52), fill="black")
+    d.line((70, 52, 70, 82), fill="black", width=6)
+    d.line((70, 60, 56, 74), fill="black", width=5)
+    d.line((70, 60, 84, 72), fill="black", width=5)
+    d.line((70, 82, 58, 104), fill="black", width=5)
+    d.line((70, 82, 82, 104), fill="black", width=5)
+    return img
+
+
+def sign_traffic_light() -> Image.Image:
+    img, d = triangle_base()
+    d.rounded_rectangle((58, 44, 82, 100), radius=5, fill="black")
+    d.ellipse((64, 50, 76, 62), fill=(220, 0, 0))
+    d.ellipse((64, 66, 76, 78), fill=(255, 200, 0))
+    d.ellipse((64, 82, 76, 94), fill=(0, 180, 0))
+    return img
+
+
+def sign_arrow(direction: float) -> Image.Image:
+    img = Image.new("RGBA", (140, 140), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse((8, 8, 132, 132), fill=(0, 90, 200), outline="white", width=4)
+    arrow = Image.new("RGBA", (140, 140), (0, 0, 0, 0))
+    ad = ImageDraw.Draw(arrow)
+    ad.polygon([(70, 30), (96, 66), (80, 66), (80, 108), (60, 108), (60, 66), (44, 66)], fill="white")
+    arrow = arrow.rotate(direction, resample=Image.BICUBIC)
+    img.alpha_composite(arrow)
+    return img
+
+
+CLASSES = {
+    "限速40": lambda: sign_speed("40"),
+    "限速60": lambda: sign_speed("60"),
+    "禁止通行": sign_no_entry,
+    "停车让行": sign_stop,
+    "注意行人": sign_pedestrian,
+    "注意信号灯": sign_traffic_light,
+    "直行": lambda: sign_arrow(0),
+    "右转": lambda: sign_arrow(-90),
+}
+
+
+def background() -> Image.Image:
+    c = random.randint(120, 205)
+    img = Image.new("RGB", (W, W), (c, c, c))
+    d = ImageDraw.Draw(img)
+    for _ in range(random.randint(2, 5)):
+        x1, y1 = random.randint(0, W), random.randint(0, W)
+        x2, y2 = random.randint(0, W), random.randint(0, W)
+        g = random.randint(70, 190)
+        d.line((x1, y1, x2, y2), fill=(g, g, g), width=random.randint(2, 6))
+    if random.random() < 0.5:
+        img = img.filter(ImageFilter.GaussianBlur(0.6))
+    return img
+
+
+def make_sample(sign: Image.Image) -> Image.Image:
+    bg = background()
+    scale = random.uniform(0.75, 1.0)
+    size = int(140 * scale)
+    s = sign.resize((size, size), Image.BICUBIC)
+    angle = random.uniform(-12, 12)
+    s = s.rotate(angle, resample=Image.BICUBIC, expand=False)
+    x = random.randint(0, W - size)
+    y = random.randint(0, W - size)
+    bg.paste(s, (x, y), s)
+    if random.random() < 0.7:
+        bg = bg.filter(ImageFilter.GaussianBlur(random.uniform(0, 0.8)))
+    return bg
+
+
+def main():
+    for split, count in (("train", 120), ("test", 30)):
+        for name, fn in CLASSES.items():
+            out = DATA / split / name
+            out.mkdir(parents=True, exist_ok=True)
+            for i in range(count):
+                sign = fn()
+                img = make_sample(sign)
+                img.save(out / f"{i:04d}.jpg", quality=92)
+            print(f"{split}/{name}: {count} 张")
+    print("示例数据生成完成")
+
+
+if __name__ == "__main__":
+    main()

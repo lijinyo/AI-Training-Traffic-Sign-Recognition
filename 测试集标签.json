@@ -1,0 +1,962 @@
+{
+  "0": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0000.jpg",
+    "label": "停车让行"
+  },
+  "1": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0001.jpg",
+    "label": "停车让行"
+  },
+  "2": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0002.jpg",
+    "label": "停车让行"
+  },
+  "3": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0003.jpg",
+    "label": "停车让行"
+  },
+  "4": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0004.jpg",
+    "label": "停车让行"
+  },
+  "5": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0005.jpg",
+    "label": "停车让行"
+  },
+  "6": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0006.jpg",
+    "label": "停车让行"
+  },
+  "7": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0007.jpg",
+    "label": "停车让行"
+  },
+  "8": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0008.jpg",
+    "label": "停车让行"
+  },
+  "9": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0009.jpg",
+    "label": "停车让行"
+  },
+  "10": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0010.jpg",
+    "label": "停车让行"
+  },
+  "11": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0011.jpg",
+    "label": "停车让行"
+  },
+  "12": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0012.jpg",
+    "label": "停车让行"
+  },
+  "13": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0013.jpg",
+    "label": "停车让行"
+  },
+  "14": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0014.jpg",
+    "label": "停车让行"
+  },
+  "15": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0015.jpg",
+    "label": "停车让行"
+  },
+  "16": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0016.jpg",
+    "label": "停车让行"
+  },
+  "17": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0017.jpg",
+    "label": "停车让行"
+  },
+  "18": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0018.jpg",
+    "label": "停车让行"
+  },
+  "19": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0019.jpg",
+    "label": "停车让行"
+  },
+  "20": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0020.jpg",
+    "label": "停车让行"
+  },
+  "21": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0021.jpg",
+    "label": "停车让行"
+  },
+  "22": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0022.jpg",
+    "label": "停车让行"
+  },
+  "23": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0023.jpg",
+    "label": "停车让行"
+  },
+  "24": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0024.jpg",
+    "label": "停车让行"
+  },
+  "25": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0025.jpg",
+    "label": "停车让行"
+  },
+  "26": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0026.jpg",
+    "label": "停车让行"
+  },
+  "27": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0027.jpg",
+    "label": "停车让行"
+  },
+  "28": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0028.jpg",
+    "label": "停车让行"
+  },
+  "29": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\停车让行\\0029.jpg",
+    "label": "停车让行"
+  },
+  "30": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0000.jpg",
+    "label": "右转"
+  },
+  "31": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0001.jpg",
+    "label": "右转"
+  },
+  "32": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0002.jpg",
+    "label": "右转"
+  },
+  "33": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0003.jpg",
+    "label": "右转"
+  },
+  "34": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0004.jpg",
+    "label": "右转"
+  },
+  "35": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0005.jpg",
+    "label": "右转"
+  },
+  "36": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0006.jpg",
+    "label": "右转"
+  },
+  "37": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0007.jpg",
+    "label": "右转"
+  },
+  "38": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0008.jpg",
+    "label": "右转"
+  },
+  "39": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0009.jpg",
+    "label": "右转"
+  },
+  "40": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0010.jpg",
+    "label": "右转"
+  },
+  "41": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0011.jpg",
+    "label": "右转"
+  },
+  "42": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0012.jpg",
+    "label": "右转"
+  },
+  "43": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0013.jpg",
+    "label": "右转"
+  },
+  "44": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0014.jpg",
+    "label": "右转"
+  },
+  "45": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0015.jpg",
+    "label": "右转"
+  },
+  "46": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0016.jpg",
+    "label": "右转"
+  },
+  "47": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0017.jpg",
+    "label": "右转"
+  },
+  "48": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0018.jpg",
+    "label": "右转"
+  },
+  "49": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0019.jpg",
+    "label": "右转"
+  },
+  "50": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0020.jpg",
+    "label": "右转"
+  },
+  "51": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0021.jpg",
+    "label": "右转"
+  },
+  "52": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0022.jpg",
+    "label": "右转"
+  },
+  "53": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0023.jpg",
+    "label": "右转"
+  },
+  "54": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0024.jpg",
+    "label": "右转"
+  },
+  "55": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0025.jpg",
+    "label": "右转"
+  },
+  "56": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0026.jpg",
+    "label": "右转"
+  },
+  "57": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0027.jpg",
+    "label": "右转"
+  },
+  "58": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0028.jpg",
+    "label": "右转"
+  },
+  "59": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\右转\\0029.jpg",
+    "label": "右转"
+  },
+  "60": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0000.jpg",
+    "label": "注意信号灯"
+  },
+  "61": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0001.jpg",
+    "label": "注意信号灯"
+  },
+  "62": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0002.jpg",
+    "label": "注意信号灯"
+  },
+  "63": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0003.jpg",
+    "label": "注意信号灯"
+  },
+  "64": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0004.jpg",
+    "label": "注意信号灯"
+  },
+  "65": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0005.jpg",
+    "label": "注意信号灯"
+  },
+  "66": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0006.jpg",
+    "label": "注意信号灯"
+  },
+  "67": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0007.jpg",
+    "label": "注意信号灯"
+  },
+  "68": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0008.jpg",
+    "label": "注意信号灯"
+  },
+  "69": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0009.jpg",
+    "label": "注意信号灯"
+  },
+  "70": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0010.jpg",
+    "label": "注意信号灯"
+  },
+  "71": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0011.jpg",
+    "label": "注意信号灯"
+  },
+  "72": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0012.jpg",
+    "label": "注意信号灯"
+  },
+  "73": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0013.jpg",
+    "label": "注意信号灯"
+  },
+  "74": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0014.jpg",
+    "label": "注意信号灯"
+  },
+  "75": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0015.jpg",
+    "label": "注意信号灯"
+  },
+  "76": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0016.jpg",
+    "label": "注意信号灯"
+  },
+  "77": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0017.jpg",
+    "label": "注意信号灯"
+  },
+  "78": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0018.jpg",
+    "label": "注意信号灯"
+  },
+  "79": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0019.jpg",
+    "label": "注意信号灯"
+  },
+  "80": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0020.jpg",
+    "label": "注意信号灯"
+  },
+  "81": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0021.jpg",
+    "label": "注意信号灯"
+  },
+  "82": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0022.jpg",
+    "label": "注意信号灯"
+  },
+  "83": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0023.jpg",
+    "label": "注意信号灯"
+  },
+  "84": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0024.jpg",
+    "label": "注意信号灯"
+  },
+  "85": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0025.jpg",
+    "label": "注意信号灯"
+  },
+  "86": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0026.jpg",
+    "label": "注意信号灯"
+  },
+  "87": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0027.jpg",
+    "label": "注意信号灯"
+  },
+  "88": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0028.jpg",
+    "label": "注意信号灯"
+  },
+  "89": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意信号灯\\0029.jpg",
+    "label": "注意信号灯"
+  },
+  "90": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0000.jpg",
+    "label": "注意行人"
+  },
+  "91": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0001.jpg",
+    "label": "注意行人"
+  },
+  "92": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0002.jpg",
+    "label": "注意行人"
+  },
+  "93": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0003.jpg",
+    "label": "注意行人"
+  },
+  "94": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0004.jpg",
+    "label": "注意行人"
+  },
+  "95": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0005.jpg",
+    "label": "注意行人"
+  },
+  "96": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0006.jpg",
+    "label": "注意行人"
+  },
+  "97": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0007.jpg",
+    "label": "注意行人"
+  },
+  "98": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0008.jpg",
+    "label": "注意行人"
+  },
+  "99": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0009.jpg",
+    "label": "注意行人"
+  },
+  "100": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0010.jpg",
+    "label": "注意行人"
+  },
+  "101": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0011.jpg",
+    "label": "注意行人"
+  },
+  "102": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0012.jpg",
+    "label": "注意行人"
+  },
+  "103": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0013.jpg",
+    "label": "注意行人"
+  },
+  "104": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0014.jpg",
+    "label": "注意行人"
+  },
+  "105": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0015.jpg",
+    "label": "注意行人"
+  },
+  "106": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0016.jpg",
+    "label": "注意行人"
+  },
+  "107": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0017.jpg",
+    "label": "注意行人"
+  },
+  "108": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0018.jpg",
+    "label": "注意行人"
+  },
+  "109": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0019.jpg",
+    "label": "注意行人"
+  },
+  "110": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0020.jpg",
+    "label": "注意行人"
+  },
+  "111": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0021.jpg",
+    "label": "注意行人"
+  },
+  "112": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0022.jpg",
+    "label": "注意行人"
+  },
+  "113": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0023.jpg",
+    "label": "注意行人"
+  },
+  "114": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0024.jpg",
+    "label": "注意行人"
+  },
+  "115": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0025.jpg",
+    "label": "注意行人"
+  },
+  "116": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0026.jpg",
+    "label": "注意行人"
+  },
+  "117": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0027.jpg",
+    "label": "注意行人"
+  },
+  "118": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0028.jpg",
+    "label": "注意行人"
+  },
+  "119": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\注意行人\\0029.jpg",
+    "label": "注意行人"
+  },
+  "120": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0000.jpg",
+    "label": "直行"
+  },
+  "121": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0001.jpg",
+    "label": "直行"
+  },
+  "122": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0002.jpg",
+    "label": "直行"
+  },
+  "123": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0003.jpg",
+    "label": "直行"
+  },
+  "124": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0004.jpg",
+    "label": "直行"
+  },
+  "125": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0005.jpg",
+    "label": "直行"
+  },
+  "126": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0006.jpg",
+    "label": "直行"
+  },
+  "127": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0007.jpg",
+    "label": "直行"
+  },
+  "128": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0008.jpg",
+    "label": "直行"
+  },
+  "129": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0009.jpg",
+    "label": "直行"
+  },
+  "130": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0010.jpg",
+    "label": "直行"
+  },
+  "131": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0011.jpg",
+    "label": "直行"
+  },
+  "132": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0012.jpg",
+    "label": "直行"
+  },
+  "133": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0013.jpg",
+    "label": "直行"
+  },
+  "134": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0014.jpg",
+    "label": "直行"
+  },
+  "135": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0015.jpg",
+    "label": "直行"
+  },
+  "136": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0016.jpg",
+    "label": "直行"
+  },
+  "137": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0017.jpg",
+    "label": "直行"
+  },
+  "138": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0018.jpg",
+    "label": "直行"
+  },
+  "139": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0019.jpg",
+    "label": "直行"
+  },
+  "140": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0020.jpg",
+    "label": "直行"
+  },
+  "141": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0021.jpg",
+    "label": "直行"
+  },
+  "142": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0022.jpg",
+    "label": "直行"
+  },
+  "143": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0023.jpg",
+    "label": "直行"
+  },
+  "144": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0024.jpg",
+    "label": "直行"
+  },
+  "145": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0025.jpg",
+    "label": "直行"
+  },
+  "146": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0026.jpg",
+    "label": "直行"
+  },
+  "147": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0027.jpg",
+    "label": "直行"
+  },
+  "148": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0028.jpg",
+    "label": "直行"
+  },
+  "149": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\直行\\0029.jpg",
+    "label": "直行"
+  },
+  "150": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0000.jpg",
+    "label": "禁止通行"
+  },
+  "151": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0001.jpg",
+    "label": "禁止通行"
+  },
+  "152": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0002.jpg",
+    "label": "禁止通行"
+  },
+  "153": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0003.jpg",
+    "label": "禁止通行"
+  },
+  "154": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0004.jpg",
+    "label": "禁止通行"
+  },
+  "155": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0005.jpg",
+    "label": "禁止通行"
+  },
+  "156": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0006.jpg",
+    "label": "禁止通行"
+  },
+  "157": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0007.jpg",
+    "label": "禁止通行"
+  },
+  "158": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0008.jpg",
+    "label": "禁止通行"
+  },
+  "159": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0009.jpg",
+    "label": "禁止通行"
+  },
+  "160": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0010.jpg",
+    "label": "禁止通行"
+  },
+  "161": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0011.jpg",
+    "label": "禁止通行"
+  },
+  "162": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0012.jpg",
+    "label": "禁止通行"
+  },
+  "163": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0013.jpg",
+    "label": "禁止通行"
+  },
+  "164": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0014.jpg",
+    "label": "禁止通行"
+  },
+  "165": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0015.jpg",
+    "label": "禁止通行"
+  },
+  "166": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0016.jpg",
+    "label": "禁止通行"
+  },
+  "167": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0017.jpg",
+    "label": "禁止通行"
+  },
+  "168": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0018.jpg",
+    "label": "禁止通行"
+  },
+  "169": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0019.jpg",
+    "label": "禁止通行"
+  },
+  "170": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0020.jpg",
+    "label": "禁止通行"
+  },
+  "171": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0021.jpg",
+    "label": "禁止通行"
+  },
+  "172": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0022.jpg",
+    "label": "禁止通行"
+  },
+  "173": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0023.jpg",
+    "label": "禁止通行"
+  },
+  "174": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0024.jpg",
+    "label": "禁止通行"
+  },
+  "175": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0025.jpg",
+    "label": "禁止通行"
+  },
+  "176": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0026.jpg",
+    "label": "禁止通行"
+  },
+  "177": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0027.jpg",
+    "label": "禁止通行"
+  },
+  "178": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0028.jpg",
+    "label": "禁止通行"
+  },
+  "179": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\禁止通行\\0029.jpg",
+    "label": "禁止通行"
+  },
+  "180": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0000.jpg",
+    "label": "限速40"
+  },
+  "181": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0001.jpg",
+    "label": "限速40"
+  },
+  "182": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0002.jpg",
+    "label": "限速40"
+  },
+  "183": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0003.jpg",
+    "label": "限速40"
+  },
+  "184": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0004.jpg",
+    "label": "限速40"
+  },
+  "185": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0005.jpg",
+    "label": "限速40"
+  },
+  "186": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0006.jpg",
+    "label": "限速40"
+  },
+  "187": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0007.jpg",
+    "label": "限速40"
+  },
+  "188": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0008.jpg",
+    "label": "限速40"
+  },
+  "189": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0009.jpg",
+    "label": "限速40"
+  },
+  "190": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0010.jpg",
+    "label": "限速40"
+  },
+  "191": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0011.jpg",
+    "label": "限速40"
+  },
+  "192": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0012.jpg",
+    "label": "限速40"
+  },
+  "193": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0013.jpg",
+    "label": "限速40"
+  },
+  "194": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0014.jpg",
+    "label": "限速40"
+  },
+  "195": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0015.jpg",
+    "label": "限速40"
+  },
+  "196": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0016.jpg",
+    "label": "限速40"
+  },
+  "197": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0017.jpg",
+    "label": "限速40"
+  },
+  "198": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0018.jpg",
+    "label": "限速40"
+  },
+  "199": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0019.jpg",
+    "label": "限速40"
+  },
+  "200": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0020.jpg",
+    "label": "限速40"
+  },
+  "201": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0021.jpg",
+    "label": "限速40"
+  },
+  "202": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0022.jpg",
+    "label": "限速40"
+  },
+  "203": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0023.jpg",
+    "label": "限速40"
+  },
+  "204": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0024.jpg",
+    "label": "限速40"
+  },
+  "205": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0025.jpg",
+    "label": "限速40"
+  },
+  "206": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0026.jpg",
+    "label": "限速40"
+  },
+  "207": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0027.jpg",
+    "label": "限速40"
+  },
+  "208": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0028.jpg",
+    "label": "限速40"
+  },
+  "209": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速40\\0029.jpg",
+    "label": "限速40"
+  },
+  "210": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0000.jpg",
+    "label": "限速60"
+  },
+  "211": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0001.jpg",
+    "label": "限速60"
+  },
+  "212": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0002.jpg",
+    "label": "限速60"
+  },
+  "213": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0003.jpg",
+    "label": "限速60"
+  },
+  "214": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0004.jpg",
+    "label": "限速60"
+  },
+  "215": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0005.jpg",
+    "label": "限速60"
+  },
+  "216": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0006.jpg",
+    "label": "限速60"
+  },
+  "217": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0007.jpg",
+    "label": "限速60"
+  },
+  "218": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0008.jpg",
+    "label": "限速60"
+  },
+  "219": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0009.jpg",
+    "label": "限速60"
+  },
+  "220": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0010.jpg",
+    "label": "限速60"
+  },
+  "221": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0011.jpg",
+    "label": "限速60"
+  },
+  "222": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0012.jpg",
+    "label": "限速60"
+  },
+  "223": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0013.jpg",
+    "label": "限速60"
+  },
+  "224": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0014.jpg",
+    "label": "限速60"
+  },
+  "225": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0015.jpg",
+    "label": "限速60"
+  },
+  "226": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0016.jpg",
+    "label": "限速60"
+  },
+  "227": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0017.jpg",
+    "label": "限速60"
+  },
+  "228": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0018.jpg",
+    "label": "限速60"
+  },
+  "229": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0019.jpg",
+    "label": "限速60"
+  },
+  "230": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0020.jpg",
+    "label": "限速60"
+  },
+  "231": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0021.jpg",
+    "label": "限速60"
+  },
+  "232": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0022.jpg",
+    "label": "限速60"
+  },
+  "233": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0023.jpg",
+    "label": "限速60"
+  },
+  "234": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0024.jpg",
+    "label": "限速60"
+  },
+  "235": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0025.jpg",
+    "label": "限速60"
+  },
+  "236": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0026.jpg",
+    "label": "限速60"
+  },
+  "237": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0027.jpg",
+    "label": "限速60"
+  },
+  "238": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0028.jpg",
+    "label": "限速60"
+  },
+  "239": {
+    "path": "D:\\pycharm\\交通标志识别系统\\data\\test\\限速60\\0029.jpg",
+    "label": "限速60"
+  }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>交通标志识别系统</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">🚦</div>
+      <div>
+        <h1>交通标志识别系统</h1>
+        <p>PyTorch · CNN · Flask ｜ 上传图片，自动识别交通标志</p>
+      </div>
+    </div>
+    <div class="badge {{ 'ok' if ready else 'warn' }}">
+      <span class="dot"></span>
+      {{ '模型已加载 · ' ~ num_classes ~ ' 类' if ready else '模型未加载' }}
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card upload-card">
+      <h2>① 选择图片</h2>
+
+      <div id="dropzone" class="dropzone" tabindex="0">
+        <div class="dz-icon">⬆️</div>
+        <p class="dz-title">把图片拖到这里</p>
+        <p class="dz-sub">或点击选择文件 · 支持 JPG / PNG / BMP · 最大 8MB</p>
+        <input id="fileInput" type="file" accept="image/*" hidden>
+      </div>
+
+      <div id="previewWrap" class="preview hidden">
+        <img id="previewImg" alt="预览">
+        <div class="preview-meta">
+          <span id="fileName">未选择文件</span>
+          <button id="btnReset" class="link-btn" type="button">重新选择</button>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btnPredict" class="btn primary" type="button" disabled>开始识别</button>
+        <button id="btnSample" class="btn ghost" type="button">试试示例</button>
+      </div>
+
+      <p id="status" class="status"></p>
+      {% if error %}<p class="status error">{{ error }}</p>{% endif %}
+    </section>
+
+    <section class="card result-card">
+      <h2>② 识别结果</h2>
+
+      <div id="emptyState" class="empty">
+        <div class="empty-icon">🖼️</div>
+        <p>上传一张交通标志图片，这里会显示识别结果</p>
+      </div>
+
+      <div id="resultBox" class="result hidden">
+        <div class="top1">
+          <div class="top1-label" id="top1Label">—</div>
+          <div class="top1-prob"><span id="top1Prob">0</span><small>%</small></div>
+          <div class="top1-tag">最可能的类别</div>
+        </div>
+        <div class="bars" id="barList"></div>
+        <p class="hint">置信度由模型 softmax 输出，仅供参考</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>交通标志识别系统 · 实训项目</span>
+    <span>模型：TrafficSignCNN · 输入 64×64</span>
+  </footer>
+
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
